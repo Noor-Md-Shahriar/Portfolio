@@ -1,0 +1,13 @@
+# Internal notes and captures — never published
+craft/
+MEMORY.md
+
+# Source files (the public CV download lives in assets/)
+/Noor_Resume_Academic.docx
+/assets/Passport Size Pic Recent.jpeg
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
