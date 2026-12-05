@@ -21,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
+<noscript><style>.extra { display: block !important; } .more { display: none !important; }</style></noscript>
 <script>
   /* Set the theme before first paint so dark-mode visitors never see a light flash. */
   (function () {
@@ -328,10 +329,11 @@
       <div class="panel__head">
         <span class="panel__icon"><svg><use href="#i-file"/></svg></span>
         <h2 class="panel__title" id="publications-title">Publications</h2>
-        <span class="panel__count">1 journal · 1 conference</span>
+        <span class="panel__count"><!-- PUBS:COUNT:START -->1 journal · 1 conference<!-- PUBS:COUNT:END --></span>
       </div>
 
       <div class="pubs">
+        <!-- PUBS:START -->
         <a class="pub" href="https://doi.org/10.1364/OPTCON.487658" target="_blank" rel="noopener">
           <div class="pub__top">
             <span class="tag tag--violet">Journal · 2023</span>
@@ -353,6 +355,7 @@
           <p class="pub__authors">B. M. A. Hossain, A. Khaleque, N. M. Shahriar, M. S. Hosen, K. S. R. Shaha, M. Mizan</p>
           <span class="pub__doi"><svg><use href="#i-external"/></svg> doi:10.1109/ECCE57851.2023.10101545</span>
         </a>
+        <!-- PUBS:END -->
       </div>
     </section>
 
@@ -506,10 +509,6 @@
         </div>
       </div>
 
-      <p class="skills__code">
-        <svg aria-hidden="true"><use href="#i-code"/></svg>
-        <span>Selected code: <a href="assets/code/motor-vibration-analysis.ipynb" download>predictive maintenance for induction motors</a> — Python, scikit-learn and FFT features (Jupyter notebook).</span>
-      </p>
     </section>
 
     <!-- ---------------------------- training ---------------------------- -->
@@ -949,3 +948,5 @@
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>
+
+

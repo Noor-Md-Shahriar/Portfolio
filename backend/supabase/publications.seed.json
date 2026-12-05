@@ -1,0 +1,28 @@
+[
+  {
+    "type": "journal",
+    "year": 2023,
+    "title": "Triple broadband polarization-insensitive tunable terahertz metamaterial absorber on the hybrid graphene–gold pattern",
+    "venue_name": "Optics Continuum",
+    "venue_detail": "vol. 2",
+    "venue_full": "Optics Continuum",
+    "publisher": "Optica Publishing Group",
+    "authors": "A. B. M. Hossain, A. Khaleque, M. Hosen, N. M. Shahriar, M. Mizan",
+    "doi": "10.1364/OPTCON.487658",
+    "accent": "violet",
+    "sort": 10
+  },
+  {
+    "type": "conference",
+    "year": 2023,
+    "title": "Polarization-insensitive terahertz tunable broadband metamaterial absorber on U-shaped graphene array",
+    "venue_name": "IEEE ECCE 2023",
+    "venue_detail": "pp. 1–5",
+    "venue_full": "2023 International Conference on Electrical, Computer and Communication Engineering (ECCE), Chittagong, Bangladesh",
+    "publisher": "IEEE",
+    "authors": "B. M. A. Hossain, A. Khaleque, N. M. Shahriar, M. S. Hosen, K. S. R. Shaha, M. Mizan",
+    "doi": "10.1109/ECCE57851.2023.10101545",
+    "accent": "indigo",
+    "sort": 20
+  }
+]

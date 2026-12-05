@@ -11,3 +11,8 @@ MEMORY.md
 Thumbs.db
 desktop.ini
 *.log
+
+# Supabase local config — NEVER commit keys (project URL + anon key stay local)
+assets/js/supabase-config.js
+.env
+.env.*
