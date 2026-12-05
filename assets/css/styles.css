@@ -1183,7 +1183,9 @@ body.drawer-open .scrim { display: block; opacity: 1; }
 }
 .shelf__item { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
 .shelf__cover {
+  display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 2 / 3;
   object-fit: cover;
   border-radius: 8px;
@@ -1273,6 +1275,7 @@ body.drawer-open .scrim { display: block; opacity: 1; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .rhythm { grid-template-columns: 1fr; }
   .personal__sub { margin-top: 22px; }
+  .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero__actions .btn { flex: 1 1 auto; }
   .fact { grid-template-columns: 70px minmax(0, 1fr); }
   .foot { flex-direction: column; align-items: flex-start; }
