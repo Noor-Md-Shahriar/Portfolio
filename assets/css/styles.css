@@ -1064,6 +1064,132 @@ body.drawer-open .scrim { display: block; opacity: 1; }
 .more button[aria-expanded="true"] svg { transform: rotate(180deg); }
 .is-hidden { display: none !important; }
 
+/* ------------------------------- personal --------------------------------- */
+.panel--indigo .panel__icon { background: var(--indigo-tint); color: var(--indigo); }
+
+.panel__more {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.6px;
+  color: var(--muted);
+}
+.panel__more a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 700;
+  color: var(--indigo-ink);
+}
+.panel__more a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.panel__more svg { width: 13px; height: 13px; }
+
+.personal__lede {
+  max-width: 68ch;
+  margin-top: 2px;
+  font-size: 14.2px;
+  line-height: 1.75;
+  color: var(--ink-soft);
+}
+
+.personal__sub {
+  margin: 26px 0 12px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.life .card { display: flex; flex-direction: column; align-items: flex-start; }
+.life .card h3 { margin-top: 8px; }
+
+.card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 12.4px;
+  font-weight: 700;
+  color: var(--indigo-ink);
+}
+.card__link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.card__link svg { width: 13px; height: 13px; }
+
+.rhythm {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.rhythm__item {
+  padding: 13px 14px 14px;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--indigo);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+.rhythm__when {
+  display: block;
+  font-size: 12.6px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.rhythm__what {
+  display: block;
+  margin-top: 6px;
+  font-size: 12.6px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.plans {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.plan {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13.2px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.plan:last-child { border-bottom: 0; padding-bottom: 2px; }
+.plan .tag { flex: 0 0 auto; margin-top: 2px; min-width: 62px; justify-content: center; }
+
+.stats--quiet { margin-top: 22px; }
+.stats--quiet .stat { background: transparent; border-style: dashed; }
+.stats--quiet .stat__value { font-size: 17px; }
+
+.shelf__note { margin-top: 10px; font-size: 12.2px; color: var(--muted); }
+
+.bridge {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.6px;
+  font-weight: 700;
+}
+.bridge a { display: inline-flex; align-items: center; gap: 6px; color: var(--indigo-ink); }
+.bridge a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.bridge svg { width: 13px; height: 13px; }
+
 /* ------------------------------ responsive -------------------------------- */
 @media (max-width: 1180px) {
   .main { padding: 22px 22px 40px; }
@@ -1071,6 +1197,7 @@ body.drawer-open .scrim { display: block; opacity: 1; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rhythm { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 1024px) {
@@ -1105,6 +1232,8 @@ body.drawer-open .scrim { display: block; opacity: 1; }
   .grid--2, .grid--3, .grid--4 { grid-template-columns: 1fr; }
   .skill-groups { grid-template-columns: 1fr; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rhythm { grid-template-columns: 1fr; }
+  .personal__sub { margin-top: 22px; }
   .hero__actions .btn { flex: 1 1 auto; }
   .fact { grid-template-columns: 70px minmax(0, 1fr); }
   .foot { flex-direction: column; align-items: flex-start; }
