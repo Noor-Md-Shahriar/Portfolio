@@ -1173,6 +1173,34 @@ body.drawer-open .scrim { display: block; opacity: 1; }
 .stats--quiet .stat { background: transparent; border-style: dashed; }
 .stats--quiet .stat__value { font-size: 17px; }
 
+.shelf-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13.2px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.shelf-list li {
+  position: relative;
+  padding-left: 14px;
+}
+.shelf-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--indigo);
+  opacity: 0.55;
+}
+.shelf-list__by { color: var(--muted); font-size: 12.2px; }
+
 .shelf__note { margin-top: 10px; font-size: 12.2px; color: var(--muted); }
 
 .bridge {
