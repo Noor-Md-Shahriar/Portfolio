@@ -196,6 +196,17 @@ button { font: inherit; color: inherit; }
   background: linear-gradient(145deg, #6c7ab8, #46528c);
   box-shadow: 0 6px 14px -6px rgba(93, 107, 167, 0.7);
 }
+.brand__avatar {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 26%;
+  background: var(--surface-3);
+  border: 2px solid var(--surface);
+  box-shadow: 0 0 0 1px var(--line), 0 6px 14px -6px rgba(15, 23, 42, 0.35);
+}
 .brand__name {
   font-size: 14px;
   font-weight: 700;
@@ -412,6 +423,7 @@ html[data-theme="dark"] .switch__thumb { transform: translateX(17px); }
 }
 .topbar__brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .topbar__brand .brand__mark { width: 36px; height: 36px; flex-basis: 36px; border-radius: 11px; font-size: 12.5px; }
+.topbar__brand .brand__avatar { width: 36px; height: 36px; flex-basis: 36px; }
 .topbar__brand strong { font-size: 13.5px; display: block; line-height: 1.25; }
 .topbar__brand span { font-size: 11px; color: var(--muted); }
 .icon-btn {
